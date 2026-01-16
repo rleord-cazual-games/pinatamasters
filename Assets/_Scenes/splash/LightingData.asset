@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1120 &112000000
+LightmapSnapshot:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: LightingData
+  m_SceneGUID: 5e043dcb7b3d22d4e90bb073b449693c
+  m_Lightmaps: []
+  m_LightProbes: {fileID: 25800000, guid: d738667fd4bd7c54294796289015c4bb, type: 2}
+  m_BakedAmbientProbeInLinear:
+    sh[ 0]: 0.113934144
+    sh[ 1]: 0.0063901115
+    sh[ 2]: -0.010672644
+    sh[ 3]: 1.5896837E-06
+    sh[ 4]: 7.424925E-07
+    sh[ 5]: -0.0015538046
+    sh[ 6]: 0.0126891015
+    sh[ 7]: -9.444802E-06
+    sh[ 8]: 0.01800239
+    sh[ 9]: 0.11887959
+    sh[10]: 0.03873197
+    sh[11]: -0.018690396
+    sh[12]: 3.3879937E-06
+    sh[13]: 1.6263043E-06
+    sh[14]: -0.003345361
+    sh[15]: 0.014967623
+    sh[16]: -1.12425105E-05
+    sh[17]: 0.020130686
+    sh[18]: 0.1049154
+    sh[19]: 0.06604057
+    sh[20]: -0.025416568
+    sh[21]: 5.981219E-06
+    sh[22]: 2.9603327E-06
+    sh[23]: -0.006926028
+    sh[24]: 0.01256649
+    sh[25]: -8.610654E-06
+    sh[26]: 0.013649703
+  m_BakedAmbientProbeInGamma:
+    sh[ 0]: 0.3460729
+    sh[ 1]: 0.0034844754
+    sh[ 2]: -0.008120589
+    sh[ 3]: 1.5944535E-06
+    sh[ 4]: 7.920567E-07
+    sh[ 5]: -0.0016193734
+    sh[ 6]: 0.014810393
+    sh[ 7]: -1.086697E-05
+    sh[ 8]: 0.024263248
+    sh[ 9]: 0.3378179
+    sh[10]: 0.06660726
+    sh[11]: -0.01379744
+    sh[12]: 2.9533091E-06
+    sh[13]: 1.4867804E-06
+    sh[14]: -0.003046183
+    sh[15]: 0.01577542
+    sh[16]: -1.0861842E-05
+    sh[17]: 0.025093693
+    sh[18]: 0.29412693
+    sh[19]: 0.13911413
+    sh[20]: -0.022776641
+    sh[21]: 5.127894E-06
+    sh[22]: 2.5254603E-06
+    sh[23]: -0.006315358
+    sh[24]: 0.013407614
+    sh[25]: -7.4460854E-06
+    sh[26]: 0.01834154
+  m_LightmappedRendererData: []
+  m_LightmappedRendererDataIDs: []
+  m_EnlightenSceneMapping:
+    m_Renderers: []
+    m_Systems: []
+    m_SystemAtlases: []
+    m_TerrainChunks: []
+  m_EnlightenSceneMappingRendererIDs: []
+  m_Lights: []
+  m_BakedReflectionProbeCubemaps:
+  - {fileID: 8900000, guid: 15352e78325629346aca386d50288c1e, type: 3}
+  m_BakedReflectionProbes: []
+  m_EnlightenData: 556e69747946530000000006352e782e7800352e322e3270340000000000000000000000000000000000000000000000000000000000000000000000000000000000
